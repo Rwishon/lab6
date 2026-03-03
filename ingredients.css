@@ -1,0 +1,70 @@
+@charset "UTF-8";
+/* CSS Document */
+
+.bun-top {
+  height: 70px;
+  width: 60%;
+  background: #cda564;
+  border-radius: 100px 100px 20px 20px;
+  border-bottom: solid 10px rgba(0,0,0,.1);
+}
+
+.cheese {
+  height: 3px;
+  width: 65%;
+  background: #5697b8;
+  border-bottom: solid 2px rgba(0,0,0,.1);
+}
+
+.tomato {
+  height: 25px;
+  width: 50%;
+  background-color: #ba492e;
+  border-bottom: solid 2px rgba(0,0,0,.1);
+}
+
+.meatball {
+  height: 26px;
+  width: 110px;
+  background: #604029;
+  border-radius: 50px;
+  display: inline-block;
+  vertical-align: top;
+}
+
+.patty {
+  height: 35px;
+  width: 65%;
+  background: #6a4824;
+  border-radius: 15px;
+  border-bottom: solid 2px rgba(0,0,0,.1);
+}
+
+.pickle {
+  height: 10px;
+  width: 65%;
+  background: #1a814b;
+  border-radius: 0 0 100px 100px;
+  border-bottom: solid 10px #69ca98;
+}
+
+.onion {
+  width: 40%;
+  background-color: #9358a5;
+  border-top: dotted 20px rgba(184, 149, 149, 0.2);
+}
+
+.bun-bottom {
+  height: 35px;
+  width: 64%;
+  background: #cda564;
+  border-radius: 20px 20px 40px 40px;
+  border-top: solid 8px rgba(0,0,0,.1)
+}
+
+.plate {
+  height: 25px;
+  width: 80%;
+  background: #742828;
+  border-radius: 20px 20px 200px 200px;
+}
